@@ -67,3 +67,18 @@ Acknowledgments and transparency
 Implemented with HTML, CSS, JavaScript, Supabase, and GitHub Pages. Document all contributors and any AI-assisted implementation accurately, and ensure that you can explain and test the code you publish.
 Project maturity
 The application and data collection infrastructure are functional; a statistical research paper is not yet completed. Publish empirical findings only after a documented data-cleaning and analysis procedure.
+> ## Research Publication
+
+**Title:** Human Pathfinding Efficiency Across Maze Sizes: An Exploratory Comparison with BFS-Optimal Paths
+
+I developed Algorithm Lab to investigate how human maze-solving efficiency compares with mathematically optimal paths.
+
+The study analyzed **141 completed volunteer maze-solving trials**, after excluding four development tests.
+
+The findings suggest that maze size alone does not consistently explain human pathfinding efficiency.
+
+**[Read the Research Paper (PDF)](Algorithm_Lab_Final_Research_Paper.pdf)**
+
+**[Try Algorithm Lab](https://rashadnabiyev009.github.io/algorithm-lab/)**
+
+*Independent student research · Exploratory pilot study · Not peer-reviewed*
