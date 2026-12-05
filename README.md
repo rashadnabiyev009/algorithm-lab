@@ -77,7 +77,7 @@ The study analyzed **141 completed volunteer maze-solving trials**, after exclud
 
 The findings suggest that maze size alone does not consistently explain human pathfinding efficiency.
 
-**[Read the Research Paper (PDF)](Algorithm_Lab_Final_Research_Paper.pdf)**
+**[Read the Research Paper (PDF)](Algorithm_Lab_Final_Research_Paper%20%282%29.pdf)**
 
 **[Try Algorithm Lab](https://rashadnabiyev009.github.io/algorithm-lab/)**
 
